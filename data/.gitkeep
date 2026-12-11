@@ -1,0 +1,2 @@
+# Keep this folder in Git. Reservation records are written here at runtime
+# and excluded from Git by .gitignore.

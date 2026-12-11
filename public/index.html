@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#213a32">
+  <meta name="description" content="Seasonal Indian dining, thoughtful events, and a table waiting for you at The Saffron Table.">
+  <title>The Saffron Table — Seasonal Indian Dining</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="The Saffron Table home">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span class="brand-copy"><strong>THE SAFFRON TABLE</strong><small>INDIAN KITCHEN · EST. 2018</small></span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="sr-only">Toggle navigation</span><span></span><span></span>
+    </button>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+      <a href="#story">Our story</a>
+      <a href="#menu">Menu</a>
+      <a href="#experiences">Experiences</a>
+      <a class="nav-cta" href="#reservation">Reserve a table <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Warmly lit restaurant dining room"></div>
+      <div class="hero-content page-shell">
+        <p class="eyebrow light">A slower kind of dining</p>
+        <h1 id="hero-title">Gather around<br><em>something memorable.</em></h1>
+        <p class="hero-description">Season-led Indian cooking, open-fire flavours and good company in the heart of the city.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#reservation">Book your table <span aria-hidden="true">↗</span></a>
+          <a class="hero-link" href="#menu">Explore the menu <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-note"><span class="note-line"></span><span>Thoughtfully sourced. Slowly savoured.</span></div>
+    </section>
+
+    <section class="quick-facts" aria-label="Restaurant highlights">
+      <div><span class="fact-icon">✳</span><span>Seasonal ingredients</span></div>
+      <div><span class="fact-icon">⌂</span><span>Open-fire kitchen</span></div>
+      <div><span class="fact-icon">♡</span><span>Made for gathering</span></div>
+      <div class="quick-hours"><span>Tue – Sun</span><strong>12 PM – 10:30 PM</strong></div>
+    </section>
+
+    <section class="story section-shell" id="story">
+      <div class="story-image-wrap">
+        <img class="story-image" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=85" alt="A table prepared for a shared meal" loading="lazy">
+        <span class="image-caption">A seat at our table is always yours.</span>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">Rooted in the familiar</p>
+        <h2>Old-world warmth.<br><em>A fresh point of view.</em></h2>
+        <p>We bring regional Indian flavours into a relaxed, contemporary dining room. Every plate begins with seasonal produce, carefully chosen spices and the belief that a meal is better when it is shared.</p>
+        <a class="underlined-link" href="#experiences">Find your occasion <span aria-hidden="true">↗</span></a>
+        <div class="signature"><span class="signature-rule"></span><span>From our kitchen, with care</span></div>
+      </div>
+    </section>
+
+    <section class="menu-section section-shell" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">A taste of the season</p><h2>Made to be <em>shared.</em></h2></div>
+        <p class="section-intro">A few favourites from our kitchen. Menus change with the season, so there is always something new to discover.</p>
+      </div>
+
+      <div class="menu-controls">
+        <div class="filter-list" role="group" aria-label="Filter menu by category">
+          <button class="filter-button is-active" type="button" data-category="all" aria-pressed="true">All plates</button>
+          <button class="filter-button" type="button" data-category="starters" aria-pressed="false">Small plates</button>
+          <button class="filter-button" type="button" data-category="mains" aria-pressed="false">From the kitchen</button>
+          <button class="filter-button" type="button" data-category="desserts" aria-pressed="false">Something sweet</button>
+          <button class="filter-button" type="button" data-category="drinks" aria-pressed="false">Drinks</button>
+        </div>
+        <label class="menu-search">
+          <span class="sr-only">Search menu</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="menu-search" type="search" placeholder="Find a dish" autocomplete="off">
+        </label>
+      </div>
+
+      <div class="menu-grid" id="menu-grid" aria-live="polite"><p class="loading-note">Setting the table…</p></div>
+      <p class="menu-footnote">Please let our team know about allergies. Our kitchen handles common allergens.</p>
+    </section>
+
+    <section class="experience-section" id="experiences">
+      <div class="section-shell">
+        <div class="section-heading experience-heading">
+          <div><p class="eyebrow light">Stay a little longer</p><h2>Good things are <em>happening.</em></h2></div>
+          <p class="section-intro">From a long Sunday lunch to a late-evening set, there is always a reason to gather.</p>
+        </div>
+        <div class="event-grid" id="event-grid" aria-live="polite"><p class="loading-note light">Finding your next occasion…</p></div>
+      </div>
+    </section>
+
+    <section class="reservation-section section-shell" id="reservation">
+      <div class="reservation-copy">
+        <p class="eyebrow">Your table is waiting</p>
+        <h2>Let’s make a<br><em>little occasion.</em></h2>
+        <p>Send us a reservation request and we’ll be in touch to confirm your table. Planning something special? Tell us in the notes.</p>
+        <div class="hours-card">
+          <div class="hours-card-heading"><span class="hours-dot"></span><span>Opening hours</span></div>
+          <div><span>Tuesday – Friday</span><strong>12:00 – 22:30</strong></div>
+          <div><span>Saturday – Sunday</span><strong>11:00 – 22:30</strong></div>
+          <div><span>Monday</span><strong>Closed</strong></div>
+        </div>
+        <p class="contact-note">For same-day bookings or groups over 12, please contact the restaurant directly.</p>
+      </div>
+
+      <div class="reservation-card">
+        <div class="form-heading"><span class="form-step">01 / YOUR VISIT</span><h3>Request a reservation</h3><p>We’ll follow up to confirm availability.</p></div>
+        <form id="reservation-form">
+          <div class="form-row">
+            <label class="field">Full name
+              <input name="name" type="text" autocomplete="name" minlength="2" maxlength="80" placeholder="Your name" required>
+            </label>
+            <label class="field">Email address
+              <input name="email" type="email" autocomplete="email" maxlength="160" placeholder="you@example.com" required>
+            </label>
+          </div>
+          <div class="form-row">
+            <label class="field">Phone number
+              <input name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[+0-9 ()-]{8,24}" placeholder="+91 98765 43210" required>
+            </label>
+            <label class="field">Guests
+              <select name="guests" required>
+                <option value="">Select guests</option>
+                <option value="1">1 guest</option><option value="2">2 guests</option>
+                <option value="3">3 guests</option><option value="4">4 guests</option>
+                <option value="5">5 guests</option><option value="6">6 guests</option>
+                <option value="7">7 guests</option><option value="8">8 guests</option>
+                <option value="9">9 guests</option><option value="10">10 guests</option>
+                <option value="11">11 guests</option><option value="12">12 guests</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row">
+            <label class="field">Date
+              <input id="reservation-date" name="date" type="date" required>
+            </label>
+            <label class="field">Arrival time
+              <select name="time" required>
+                <option value="">Choose a time</option>
+                <option value="12:00">12:00 PM</option><option value="12:30">12:30 PM</option>
+                <option value="13:00">1:00 PM</option><option value="13:30">1:30 PM</option>
+                <option value="18:00">6:00 PM</option><option value="18:30">6:30 PM</option>
+                <option value="19:00">7:00 PM</option><option value="19:30">7:30 PM</option>
+                <option value="20:00">8:00 PM</option><option value="20:30">8:30 PM</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">Occasion <span class="optional">(optional)</span>
+            <select name="occasion" id="reservation-occasion">
+              <option value="">Just a table, please</option>
+              <option>Birthday</option><option>Anniversary</option><option>Family gathering</option>
+              <option>Date night</option><option>Friday Live Music</option>
+              <option>Sunday Long Lunch</option><option>Chef’s Table</option><option>Other</option>
+            </select>
+          </label>
+          <label class="field">Anything we should know? <span class="optional">(optional)</span>
+            <textarea name="notes" rows="3" maxlength="500" placeholder="Dietary needs, accessibility requests, or a note for our team"></textarea>
+          </label>
+          <button class="button button-dark submit-button" id="reservation-submit" type="submit">
+            <span>Request my table</span><span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-disclaimer">Your request is not confirmed until our team contacts you.</p>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-main section-shell">
+      <div>
+        <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span><span class="brand-copy"><strong>THE SAFFRON TABLE</strong><small>INDIAN KITCHEN · EST. 2018</small></span></a>
+        <p class="footer-description">A neighbourhood table for good food and unhurried evenings.</p>
+      </div>
+      <div class="footer-column"><span class="footer-label">FIND US</span><p>Sample address<br>Your city, India</p></div>
+      <div class="footer-column"><span class="footer-label">SAY HELLO</span><p>Replace with restaurant contact details before publishing.</p></div>
+      <div class="footer-column"><span class="footer-label">FOLLOW ALONG</span><a href="#top">Instagram ↗</a></div>
+    </div>
+    <div class="footer-bottom section-shell">
+      <span>© <span id="current-year"></span> The Saffron Table</span>
+      <span>Made for good company.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
